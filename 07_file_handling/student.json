@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Kumar",
+        "age": 22,
+        "department": "it"
+    },
+    {
+        "name": "Deepak",
+        "age": 25,
+        "department": "it"
+    },
+    {
+        "name": "Prakash",
+        "age": 26,
+        "department": "it"
+    }
+]
